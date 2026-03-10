@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore our wide range of cars available for sale at CarWorld. Find your dream car today!">
+    <title>Cars - CarWorld</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Live Updates Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+            <!-- Duplicate for seamless scroll -->
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="pics/new_logo.png" alt="CarWorld Logo" class="logo-img">
+                <h2 class="logo-text">CarWorld</h2>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="cars.html" class="active">Cars</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Cars Hero Banner -->
+        <section class="cars-hero">
+            <div class="hero-content">
+                <div class="chip">Premium Selection</div>
+                <h1>Find Your <span>Dream Car</span></h1>
+                <p>Explore our vast inventory of luxury, economy, and sports vehicles. Exceptional quality guaranteed.
+                </p>
+            </div>
+        </section>
+
+        <!-- Filters Section -->
+        <section class="cars-filters">
+            <h2>Search Filters</h2>
+            <form class="filter-form">
+                <select name="make" id="make">
+                    <option value="">All Makes</option>
+                    <option value="Toyota">Toyota</option>
+                    <option value="Honda">Honda</option>
+                    <option value="Ford">Ford</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Audi">Audi</option>
+                    <option value="Tesla">Tesla</option>
+                    <option value="Mercedes">Mercedes</option>
+                </select>
+                <select name="model" id="model">
+                    <option value="">All Body Styles</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Hatchback">Hatchback</option>
+                    <option value="Coupe">Coupe</option>
+                    <option value="Convertible">Convertible</option>
+                </select>
+                <select name="price" id="price">
+                    <option value="">All Prices</option>
+                    <option value="0-30000">Under $30,000</option>
+                    <option value="30000-50000">$30,000 - $50,000</option>
+                    <option value="50000-80000">$50,000 - $80,000</option>
+                    <option value="80000+">$80,000+</option>
+                </select>
+                <button type="submit" class="cta-button">Apply Filters</button>
+            </form>
+        </section>
+
+        <!-- Cars Grid -->
+        <section class="cars-grid">
+            <div class="car-card" data-make="Toyota" data-model="Sedan" data-price="25000">
+                <img src="pics/car5.jpg" alt="Toyota Camry" style="cursor: zoom-in;" onclick="openImageViewer(this.src)">
+                <h3>Toyota Camry</h3>
+                <div class="price-tag">$25,000</div>
+                <div class="car-specs">
+                    <div><i class="fas fa-road"></i> 15,000 miles</div>
+                    <div><i class="fas fa-calendar-alt"></i> 2022</div>
+                    <div><i class="fas fa-gas-pump"></i> Hybrid</div>
+                    <div><i class="fas fa-cogs"></i> Auto</div>
+                </div>
+                <button onclick="showDetails('camry')" class="cta-button">View Details</button>
+            </div>
+
+            <div class="car-card" data-make="Honda" data-model="SUV" data-price="30000">
+                <img src="pics/car9.webp" alt="Honda CR-V" style="cursor: zoom-in;" onclick="openImageViewer(this.src)">
+                <h3>Honda CR-V</h3>
+                <div class="price-tag">$30,000</div>
+                <div class="car-specs">
+                    <div><i class="fas fa-road"></i> 10,000 miles</div>
+                    <div><i class="fas fa-calendar-alt"></i> 2021</div>
+                    <div><i class="fas fa-gas-pump"></i> Petrol</div>
+                    <div><i class="fas fa-cogs"></i> Auto</div>
+                </div>
+                <button onclick="showDetails('crv')" class="cta-button">View Details</button>
+            </div>
+
+            <div class="car-card" data-make="Tesla" data-model="Sedan" data-price="50000">
+                <img src="pics/car4.webp" alt="Tesla Model 3" style="cursor: zoom-in;" onclick="openImageViewer(this.src)">
+                <h3>Tesla Model 3</h3>
+                <div class="price-tag">$50,000</div>
+                <div class="car-specs">
+                    <div><i class="fas fa-road"></i> 5,000 miles</div>
+                    <div><i class="fas fa-calendar-alt"></i> 2023</div>
+                    <div><i class="fas fa-bolt"></i> Electric</div>
+                    <div><i class="fas fa-cogs"></i> Auto</div>
+                </div>
+                <button onclick="showDetails('model3')" class="cta-button">View Details</button>
+            </div>
+
+            <div class="car-card" data-make="BMW" data-model="SUV" data-price="60000">
+                <img src="pics/cars7.jpg" alt="BMW X5" style="cursor: zoom-in;" onclick="openImageViewer(this.src)">
+                <h3>BMW X5</h3>
+                <div class="price-tag">$60,000</div>
+                <div class="car-specs">
+                    <div><i class="fas fa-road"></i> 12,000 miles</div>
+                    <div><i class="fas fa-calendar-alt"></i> 2022</div>
+                    <div><i class="fas fa-gas-pump"></i> Diesel</div>
+                    <div><i class="fas fa-cogs"></i> Auto</div>
+                </div>
+                <button onclick="showDetails('x5')" class="cta-button">View Details</button>
+            </div>
+
+            <div class="car-card" data-make="Audi" data-model="Sedan" data-price="42000">
+                <img src="pics/car1.jpg" alt="Audi A4" style="cursor: zoom-in;" onclick="openImageViewer(this.src)">
+                <h3>Audi A4</h3>
+                <div class="price-tag">$42,000</div>
+                <div class="car-specs">
+                    <div><i class="fas fa-road"></i> 8,000 miles</div>
+                    <div><i class="fas fa-calendar-alt"></i> 2023</div>
+                    <div><i class="fas fa-gas-pump"></i> Petrol</div>
+                    <div><i class="fas fa-cogs"></i> Auto</div>
+                </div>
+                <button onclick="showDetails('a4')" class="cta-button">View Details</button>
+            </div>
+
+            <div class="car-card" data-make="Ford" data-model="Coupe" data-price="55000">
+                <img src="pics/mustang_premium.png" alt="Ford Mustang" style="cursor: zoom-in;" onclick="openImageViewer(this.src)">
+                <h3>Ford Mustang</h3>
+                <div class="price-tag">$55,000</div>
+                <div class="car-specs">
+                    <div><i class="fas fa-road"></i> 3,000 miles</div>
+                    <div><i class="fas fa-calendar-alt"></i> 2023</div>
+                    <div><i class="fas fa-gas-pump"></i> Petrol</div>
+                    <div><i class="fas fa-cogs"></i> Manual</div>
+                </div>
+                <button onclick="showDetails('mustang')" class="cta-button">View Details</button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3>About CarWorld</h3>
+                <p>CarWorld is your ultimate destination for finding the latest premium car models, exclusive deals, and
+                    expert automotive reviews. Drive your dream today with our state-of-the-art selection.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="cars.html"><i class="fas fa-chevron-right"></i> Our Cars</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <p>Follow us on social media for the latest automotive news and updates.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive offers and updates.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CarWorld. All rights reserved. Designed with <i class="fas fa-heart"
+                    style="color: var(--primary-color);"></i> for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="widgets-container">
+        <a href="https://wa.me/1234567890" target="_blank" class="widget-btn whatsapp-btn" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button class="widget-btn chat-btn" id="openChat" title="Live Support" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- Chatbox UI -->
+    <div class="chatbox" id="chatbox">
+        <div class="chatbox-header">
+            <div class="chat-title">
+                <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-info">
+                    <h3>Support Agent <span class="online-dot"></span></h3>
+                    <p>Typically replies instantly</p>
+                </div>
+            </div>
+            <button class="close-chat" onclick="toggleChat()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbox-body" id="chatBody">
+            <div class="chat-msg bot">
+                Hello! Welcome to CarWorld. How can I help you find your dream car today?
+                <span class="chat-time" id="timeNow"></span>
+            </div>
+        </div>
+        <div class="chatbox-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChat(event)">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Car Details Modal -->
+    <div class="modal-overlay" id="detailsModal">
+        <div class="details-modal">
+            <button class="close-modal" onclick="closeDetails()"><i class="fas fa-times"></i></button>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="modal-chip" id="modalChip">Car DNA</div>
+                    <h2 id="modalTitle">Car Details</h2>
+                    <div class="modal-price" id="modalPrice">$0.00</div>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-image">
+                        <img src="" alt="" id="modalImg" style="cursor: zoom-in;" onclick="openImageViewer(this.src)">
+                    </div>
+                    <div class="modal-info">
+                        <div class="specs-grid">
+                            <div class="spec-item">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <div>
+                                    <p>Horsepower</p>
+                                    <h4 id="modalHP">0 HP</h4>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-bolt"></i>
+                                <div>
+                                    <p>0-60 MPH</p>
+                                    <h4 id="modalSpeed">0s</h4>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-microchip"></i>
+                                <div>
+                                    <p>Engine</p>
+                                    <h4 id="modalEngine">V0</h4>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-gas-pump"></i>
+                                <div>
+                                    <p>Top Speed</p>
+                                    <h4 id="modalTopSpeed">0 MPH</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-description">
+                            <h3>Key Features</h3>
+                            <ul id="modalFeatures">
+                            </ul>
+                        </div>
+                        <div class="modal-actions">
+                            <a href="Contact.html" class="cta-button">Inquire Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Image Viewer Modal -->
+    <div class="image-viewer-overlay" id="imageViewerOverlay">
+        <button class="viewer-close" onclick="closeImageViewer()" title="Close Viewer"><i class="fas fa-times"></i></button>
+        <div class="viewer-controls">
+            <button onclick="zoomViewer(0.5)" title="Zoom In"><i class="fas fa-search-plus"></i></button>
+            <button onclick="zoomViewer(-0.5)" title="Zoom Out"><i class="fas fa-search-minus"></i></button>
+            <button onclick="resetViewer()" title="Reset View"><i class="fas fa-compress"></i></button>
+        </div>
+        <div class="viewer-container" id="viewerContainer">
+            <img src="" alt="Zoomed Car" id="viewerImage">
+            <div class="drag-hint"><i class="fas fa-hand-paper"></i> Click & Drag to Pan</div>
+        </div>
+    </div>
+
+    <script>
+        const carData = {
+            'camry': {
+                title: 'Toyota Camry',
+                price: '$25,000',
+                img: 'pics/car5.jpg',
+                chip: 'Economy King',
+                hp: '203 HP',
+                speed: '7.6s',
+                engine: '2.5L 4-Cyl',
+                top: '135 MPH',
+                features: ['Dual Zone Climate Control', 'Toyota Safety Sense 2.5', 'Apple CarPlay & Android Auto', 'Dynamic Radar Cruise Control']
+            },
+            'crv': {
+                title: 'Honda CR-V',
+                price: '$30,000',
+                img: 'pics/car9.webp',
+                chip: 'Reliability Star',
+                hp: '190 HP',
+                speed: '8.2s',
+                engine: '1.5L Turbo',
+                top: '124 MPH',
+                features: ['Real-Time AWD', 'Honda Sensing Suite', 'Hands-Free Power Tailgate', 'Heated Front Seats']
+            },
+            'model3': {
+                title: 'Tesla Model 3',
+                price: '$50,000',
+                img: 'pics/car4.webp',
+                chip: 'Electric Future',
+                hp: '450 HP',
+                speed: '3.1s',
+                engine: 'Dual Motor',
+                top: '162 MPH',
+                features: ['Autopilot Hardware', '15-inch Touchscreen', 'Glass Roof', 'Supercharger Access']
+            },
+            'x5': {
+                title: 'BMW X5',
+                price: '$60,000',
+                img: 'pics/cars7.jpg',
+                chip: 'Luxury Beast',
+                hp: '335 HP',
+                speed: '5.3s',
+                engine: '3.0L Inline-6',
+                top: '151 MPH',
+                features: ['iDrive 7.0 System', 'Panoramic Moonroof', 'Adaptive M Suspension', 'Vernasca Leather']
+            },
+            'a4': {
+                title: 'Audi A4',
+                price: '$42,000',
+                img: 'pics/car1.jpg',
+                chip: 'Executive Style',
+                hp: '261 HP',
+                speed: '5.2s',
+                engine: '2.0L TFSI',
+                top: '130 MPH',
+                features: ['Virtual Cockpit Plus', 'quattro® AWD', 'Bang & Olufsen Support', 'Matrix LED Headlights']
+            },
+            'mustang': {
+                title: 'Ford Mustang',
+                price: '$55,000',
+                img: 'pics/mustang_premium.png',
+                chip: 'Muscle Legend',
+                hp: '480 HP',
+                speed: '4.2s',
+                engine: '5.0L Ti-VCT V8',
+                top: '163 MPH',
+                features: ['Magneride Damping', 'Brembo® Braking System', 'Active Valve Exhaust', 'Track Apps™']
+            }
+        };
+
+        function showDetails(carId) {
+            const car = carData[carId];
+            if (!car) return;
+
+            document.getElementById('modalTitle').innerText = car.title;
+            document.getElementById('modalPrice').innerText = car.price;
+            document.getElementById('modalImg').src = car.img;
+            document.getElementById('modalChip').innerText = car.chip;
+            document.getElementById('modalHP').innerText = car.hp;
+            document.getElementById('modalSpeed').innerText = car.speed;
+            document.getElementById('modalEngine').innerText = car.engine;
+            document.getElementById('modalTopSpeed').innerText = car.top;
+
+            const featuresList = document.getElementById('modalFeatures');
+            featuresList.innerHTML = '';
+            car.features.forEach(f => {
+                const li = document.createElement('li');
+                li.innerHTML = `<i class="fas fa-check-circle"></i> ${f}`;
+                featuresList.appendChild(li);
+            });
+
+            const modal = document.getElementById('detailsModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDetails() {
+            const modal = document.getElementById('detailsModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close on overlay click
+        document.getElementById('detailsModal').addEventListener('click', function (e) {
+            if (e.target === this) closeDetails();
+        });
+
+        function applyFilters() {
+            const make = document.getElementById('make').value;
+            const model = document.getElementById('model').value;
+            const priceRange = document.getElementById('price').value;
+
+            const cards = document.querySelectorAll('.car-card');
+            const filterSection = document.querySelector('.cars-filters');
+
+            cards.forEach(card => {
+                const cardMake = card.getAttribute('data-make');
+                const cardModel = card.getAttribute('data-model');
+                const cardPrice = parseInt(card.getAttribute('data-price'));
+
+                let show = true;
+
+                if (make && cardMake !== make) show = false;
+                if (model && cardModel !== model) show = false;
+
+                if (priceRange) {
+                    if (priceRange === '0-20000' && cardPrice > 20000) show = false;
+                    else if (priceRange === '20000-40000' && (cardPrice < 20000 || cardPrice > 40000)) show = false;
+                    else if (priceRange === '40000-60000' && (cardPrice < 40000 || cardPrice > 60000)) show = false;
+                    else if (priceRange === '60000+' && cardPrice < 60000) show = false;
+                }
+
+                card.style.display = show ? 'flex' : 'none';
+            });
+
+            if (make || model || priceRange) {
+                filterSection.classList.add('collapsed');
+            } else {
+                filterSection.classList.remove('collapsed');
+            }
+        }
+
+        // Removed automatic filtering on change listeners to satisfy "Apply Filters button pr click krne pr results show hon"
+
+        document.querySelector('.filter-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            applyFilters();
+        });
+
+        document.getElementById('timeNow').innerText = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        function toggleChat() {
+            const chatbox = document.getElementById('chatbox');
+            chatbox.classList.toggle('active');
+            if (chatbox.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+            }
+        }
+
+        function handleChat(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const chatBody = document.getElementById('chatBody');
+            const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            const userMsg = document.createElement('div');
+            userMsg.className = 'chat-msg user';
+            userMsg.innerHTML = text + '<span class="chat-time">' + time + '</span>';
+            chatBody.appendChild(userMsg);
+
+            input.value = '';
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            setTimeout(() => {
+                const botMsg = document.createElement('div');
+                botMsg.className = 'chat-msg bot';
+                botMsg.innerHTML = 'Thanks for your message! An agent will be with you shortly. <span class="chat-time">' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + '</span>';
+                chatBody.appendChild(botMsg);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }, 1000);
+        }
+
+        /* --- Image Viewer Logic --- */
+        const viewerOverlay = document.getElementById('imageViewerOverlay');
+        const viewerImage = document.getElementById('viewerImage');
+        const viewerContainer = document.getElementById('viewerContainer');
+        let viewScale = 1;
+        let viewTranslateX = 0;
+        let viewTranslateY = 0;
+        let isDragging = false;
+        let startX, startY;
+
+        function openImageViewer(src) {
+            viewerImage.src = src;
+            viewerOverlay.classList.add('active');
+            resetViewer();
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeImageViewer() {
+            viewerOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function zoomViewer(delta) {
+            viewScale += delta;
+            if (viewScale < 0.5) viewScale = 0.5;
+            if (viewScale > 5) viewScale = 5;
+            updateViewTransform();
+        }
+
+        function resetViewer() {
+            viewScale = 1;
+            viewTranslateX = 0;
+            viewTranslateY = 0;
+            updateViewTransform();
+        }
+
+        function updateViewTransform() {
+            viewerImage.style.transform = `translate(${viewTranslateX}px, ${viewTranslateY}px) scale(${viewScale})`;
+        }
+
+        // Mouse Dragging Logic
+        viewerContainer.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            startX = e.clientX - viewTranslateX;
+            startY = e.clientY - viewTranslateY;
+            viewerContainer.style.cursor = 'grabbing';
+            e.preventDefault(); // prevent native image dragging
+        });
+
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            viewTranslateX = e.clientX - startX;
+            viewTranslateY = e.clientY - startY;
+            updateViewTransform();
+        });
+
+        window.addEventListener('mouseup', () => {
+            isDragging = false;
+            viewerContainer.style.cursor = 'grab';
+        });
+
+        // Touch Dragging Logic
+        viewerContainer.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                isDragging = true;
+                startX = e.touches[0].clientX - viewTranslateX;
+                startY = e.touches[0].clientY - viewTranslateY;
+            }
+        });
+
+        window.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            viewTranslateX = e.touches[0].clientX - startX;
+            viewTranslateY = e.touches[0].clientY - startY;
+            updateViewTransform();
+        });
+
+        window.addEventListener('touchend', () => {
+            isDragging = false;
+        });
+
+        // Mouse Wheel Zoom Logic
+        viewerContainer.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            if (e.deltaY < 0) {
+                zoomViewer(0.2); // zoom in
+            } else {
+                zoomViewer(-0.2); // zoom out
+            }
+        });
+    </script>
+</body>
+
+</html>

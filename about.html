@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn more about CarWorld, your trusted partner in finding the best cars and deals.">
+    <title>About Us - CarWorld</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Live Updates Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+            <!-- Duplicate for seamless scroll -->
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="pics/new_logo.png" alt="CarWorld Logo" class="logo-img">
+                <h2 class="logo-text">CarWorld</h2>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section for About Page -->
+        <section class="about-hero">
+            <div class="hero-content">
+                <h1 class="fade-up">About <span>CarWorld</span></h1>
+                <p class="fade-up delay-1">Driving Excellence, Delivering Dreams Since 2010.</p>
+            </div>
+        </section>
+
+        <!-- Story / Who we are -->
+        <section class="about-story">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title" style="text-align: left;">Who We <span>Are</span></h2>
+                    <p>CarWorld is a leading online platform dedicated to helping car enthusiasts find their dream cars.
+                        With years of experience in the automotive industry, we provide expert reviews, the latest car
+                        models, and unbeatable deals to make your car-buying journey seamless and enjoyable.</p>
+                    <p>We believe in transparency, quality, and a customer-first approach, ensuring that every vehicle
+                        we offer meets the highest standards of excellence.</p>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="pics/logo.webp" alt="CarWorld Excellence" class="main-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Standalone Stats Section -->
+        <section class="standalone-stats">
+            <div class="stats-container">
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-clock-rotate-left"></i></div>
+                    <div class="stat-number">
+                        <h3 class="counter" data-target="15">0</h3><span>+</span>
+                    </div>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-car-side"></i></div>
+                    <div class="stat-number">
+                        <h3 class="counter" data-target="10000">0</h3><span>+</span>
+                    </div>
+                    <p>Cars Sold</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                    <div class="stat-number">
+                        <h3 class="counter" data-target="99">0</h3><span>%</span>
+                    </div>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Section -->
+        <section class="values-section">
+            <h2 class="section-title">Our Core <span>Values</span></h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="icon-wrapper"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Trust & Transparency</h3>
+                    <p>We believe in complete honesty in all our dealings. No hidden fees, no surprises.</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon-wrapper"><i class="fas fa-gem"></i></div>
+                    <h3>Premium Quality</h3>
+                    <p>Every vehicle undergoes a rigorous 150-point inspection before it reaches our showroom.</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon-wrapper"><i class="fas fa-users"></i></div>
+                    <h3>Customer First</h3>
+                    <p>Your satisfaction is our priority. We tailor our services to meet your specific needs.</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon-wrapper"><i class="fas fa-leaf"></i></div>
+                    <h3>Sustainability</h3>
+                    <p>Committed to a greener future, offering a wide range of hybrid and electric vehicles.</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon-wrapper"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Expertise & Knowledge</h3>
+                    <p>Our experts provide technical advice to help you make informed decisions.</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon-wrapper"><i class="fas fa-handshake"></i></div>
+                    <h3>Integrity & Ethics</h3>
+                    <p>We operate with high moral standards, ensuring fair pricing and honesty.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="mission-section">
+            <div class="mission-glow"></div>
+            <div class="mission-premium-container">
+                <div class="mission-decoration">
+                    <span class="line"></span>
+                    <i class="fas fa-gem"></i>
+                    <span class="line"></span>
+                </div>
+                <h2 class="mission-title">Our <span>Mission</span></h2>
+                <div class="mission-box">
+                    <i class="fas fa-quote-left quote-top"></i>
+                    <p class="mission-text">To empower car buyers with the knowledge and tools they need to make
+                        informed decisions, offering a curated selection of world-class vehicles with absolute
+                        transparency and unmatched excellence.</p>
+                    <i class="fas fa-quote-right quote-bottom"></i>
+                </div>
+                <div class="mission-stats-lite">
+                    <span><i class="fas fa-check-circle"></i> Certified Quality</span>
+                    <span><i class="fas fa-shield-alt"></i> Trusted Partners</span>
+                    <span><i class="fas fa-star"></i> 5-Star Service</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <h2 class="section-title">Meet Our <span>Team</span></h2>
+            <div class="team-grid">
+                <div class="team-member-card">
+                    <div class="img-container">
+                        <img src="pics/4.webp" alt="Alex Doe">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Alex Doe</h3>
+                        <p class="role">CEO & Founder</p>
+                    </div>
+                </div>
+                <div class="team-member-card">
+                    <div class="img-container">
+                        <img src="pics/5.jpg" alt="Jane Smith">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Jane Smith</h3>
+                        <p class="role">Head of Sales</p>
+                    </div>
+                </div>
+                <div class="team-member-card">
+                    <div class="img-container">
+                        <img src="pics/mechanic.png" alt="Micheal Johnson">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Micheal Johnson</h3>
+                        <p class="role">Lead Mechanic</p>
+                    </div>
+                </div>
+                <div class="team-member-card">
+                    <div class="img-container">
+                        <img src="pics/team_4.png" alt="Michael Chen">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Michael Chen</h3>
+                        <p class="role">Lead Technician</p>
+                    </div>
+                </div>
+                <div class="team-member-card">
+                    <div class="img-container">
+                        <img src="pics/team_sarah_v3.jpg" alt="Sarah Wilson">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sarah Wilson</h3>
+                        <p class="role">Sales Executive</p>
+                    </div>
+                </div>
+                <div class="team-member-card">
+                    <div class="img-container">
+                        <img src="pics/team_david.jpg" alt="David Rossi">
+                        <div class="social-overlay">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>David Rossi</h3>
+                        <p class="role">Logistics Manager</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3>About CarWorld</h3>
+                <p>CarWorld is your ultimate destination for finding the latest premium car models, exclusive deals, and
+                    expert automotive reviews. Drive your dream today with our state-of-the-art selection.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="cars.html"><i class="fas fa-chevron-right"></i> Our Cars</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <p>Follow us on social media for the latest automotive news and updates.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive offers and updates.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CarWorld. All rights reserved. Designed with <i class="fas fa-heart"
+                    style="color: var(--primary-color);"></i> for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="widgets-container">
+        <a href="https://wa.me/1234567890" target="_blank" class="widget-btn whatsapp-btn" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button class="widget-btn chat-btn" id="openChat" title="Live Support" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- Chatbox UI -->
+    <div class="chatbox" id="chatbox">
+        <div class="chatbox-header">
+            <div class="chat-title">
+                <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-info">
+                    <h3>Support Agent <span class="online-dot"></span></h3>
+                    <p>Typically replies instantly</p>
+                </div>
+            </div>
+            <button class="close-chat" onclick="toggleChat()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbox-body" id="chatBody">
+            <div class="chat-msg bot">
+                Hello! Welcome to CarWorld. How can I help you find your dream car today?
+                <span class="chat-time" id="timeNow"></span>
+            </div>
+        </div>
+        <div class="chatbox-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChat(event)">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('timeNow').innerText = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+        // Counter Animation
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc);
+                    setTimeout(animateCounters, 10);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsContainer = document.querySelector('.stats-container');
+        if (statsContainer) {
+            observer.observe(statsContainer);
+        }
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        function toggleChat() {
+            const chatbox = document.getElementById('chatbox');
+            chatbox.classList.toggle('active');
+            if (chatbox.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+            }
+        }
+
+        function handleChat(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const chatBody = document.getElementById('chatBody');
+            const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            const userMsg = document.createElement('div');
+            userMsg.className = 'chat-msg user';
+            userMsg.innerHTML = text + '<span class="chat-time">' + time + '</span>';
+            chatBody.appendChild(userMsg);
+
+            input.value = '';
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            setTimeout(() => {
+                const botMsg = document.createElement('div');
+                botMsg.className = 'chat-msg bot';
+                botMsg.innerHTML = 'Thanks for your message! An agent will be with you shortly. <span class="chat-time">' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + '</span>';
+                chatBody.appendChild(botMsg);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }, 1000);
+        }
+    </script>
+</body>
+
+</html>

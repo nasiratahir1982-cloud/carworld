@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact CarWorld for inquiries, support, or to schedule a test drive. We're here to help!">
+    <title>Contact Us - CarWorld</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Live Updates Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+            <!-- Duplicate for seamless scroll -->
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="pics/new_logo.png" alt="CarWorld Logo" class="logo-img">
+                <h2 class="logo-text">CarWorld</h2>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Contact Hero Section -->
+        <section class="contact-hero">
+            <div>
+                <h1>Contact <span>Us</span></h1>
+                <p>We're here to help you drive your dream car. Get in touch with our team today and let's get started.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-container">
+            <!-- Left Side: Contact Details and Map -->
+            <div class="contact-left">
+                <div class="contact-details">
+                    <h2 class="section-title">Get in
+                        <span>Touch</span>
+                    </h2>
+                    <p class="contact-subtitle">
+                        Have questions or
+                        need assistance? Contact us using the information below or fill out the form. Our automotive
+                        experts are ready to guide you.</p>
+
+                    <div class="contact-info-blocks">
+                        <div class="info-card">
+                            <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="details">
+                                <h4>Our Location</h4>
+                                <p>123 CarWorld Drive, UK</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                            <div class="details">
+                                <h4>Phone Number</h4>
+                                <p>+44 (123) 456-7890</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                            <div class="details">
+                                <h4>Email Address</h4>
+                                <p>info@carworld.com</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                            <div class="details">
+                                <h4>Business Hours</h4>
+                                <p>Mon - Fri: 9 AM - 6 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map" style="margin-top: 15px;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d155060.89252944387!2d-2.110286089057597!3d52.60890785717627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4870a557c18ddc7f%3A0x782a0809e90d9b9b!2sAutotrade%20Birmingham!5e0!3m2!1sen!2suk!4v1738883034726!5m2!1sen!2suk"
+                        style="border:0;" allowfullscreen="" loading="lazy" aria-label="CarWorld Location Map">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Right Side: Contact Form -->
+            <div class="contact-form-wrapper">
+                <h2>Send Us a Message</h2>
+                <p>Fill out the form below and our team will get back to you within 24 hours.</p>
+                <form class="premium-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+44 (123) 456-7890">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="How can we assist you today?"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button"
+                        style="width: auto; min-width: 200px; justify-content: center; margin-top: 10px; border-radius: 10px; padding: 12px 30px;">Send
+                        Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+
+                <!-- New Advantage Section to fill space -->
+                <div class="contact-advantage">
+                    <h3>The CarWorld <span>Advantage</span></h3>
+                    <div class="advantage-grid">
+                        <div class="advantage-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Secure Deals</h4>
+                                <p>Verified transactions</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4>Expert Help</h4>
+                                <p>24/7 VIP Support</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-history"></i>
+                            <div>
+                                <h4>History Check</h4>
+                                <p>Full transparency</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-gem"></i>
+                            <div>
+                                <h4>Elite Care</h4>
+                                <p>Premium experience</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-bolt"></i>
+                            <div>
+                                <h4>Fast Response</h4>
+                                <p>Under 24 hours</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-crown"></i>
+                            <div>
+                                <h4>Luxury Choice</h4>
+                                <p>Premium selection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3>About CarWorld</h3>
+                <p>CarWorld is your ultimate destination for finding the latest premium car models, exclusive deals, and
+                    expert automotive reviews. Drive your dream today with our state-of-the-art selection.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="cars.html"><i class="fas fa-chevron-right"></i> Our Cars</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <p>Follow us on social media for the latest automotive news and updates.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive offers and updates.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CarWorld. All rights reserved. Designed with <i class="fas fa-heart"
+                    style="color: var(--primary-color);"></i> for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="widgets-container">
+        <a href="https://wa.me/1234567890" target="_blank" class="widget-btn whatsapp-btn" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button class="widget-btn chat-btn" id="openChat" title="Live Support" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- Chatbox UI -->
+    <div class="chatbox" id="chatbox">
+        <div class="chatbox-header">
+            <div class="chat-title">
+                <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-info">
+                    <h3>Support Agent <span class="online-dot"></span></h3>
+                    <p>Typically replies instantly</p>
+                </div>
+            </div>
+            <button class="close-chat" onclick="toggleChat()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbox-body" id="chatBody">
+            <div class="chat-msg bot">
+                Hello! Welcome to CarWorld. How can I help you find your dream car today?
+                <span class="chat-time" id="timeNow"></span>
+            </div>
+        </div>
+        <div class="chatbox-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChat(event)">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('timeNow').innerText = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        function toggleChat() {
+            const chatbox = document.getElementById('chatbox');
+            chatbox.classList.toggle('active');
+            if (chatbox.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+            }
+        }
+
+        function handleChat(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const chatBody = document.getElementById('chatBody');
+            const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            const userMsg = document.createElement('div');
+            userMsg.className = 'chat-msg user';
+            userMsg.innerHTML = text + '<span class="chat-time">' + time + '</span>';
+            chatBody.appendChild(userMsg);
+
+            input.value = '';
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            setTimeout(() => {
+                const botMsg = document.createElement('div');
+                botMsg.className = 'chat-msg bot';
+                botMsg.innerHTML = 'Thanks for your message! An agent will be with you shortly. <span class="chat-time">' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + '</span>';
+                chatBody.appendChild(botMsg);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }, 1000);
+        }
+    </script>
+</body>
+
+</html>

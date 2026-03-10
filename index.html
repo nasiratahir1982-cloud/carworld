@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Welcome to CarWorld, your one-stop destination for finding the latest car models, best deals, and expert reviews.">
+    <title>CarWorld - Find Your Dream Car</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Live Updates Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+            <!-- Duplicate for seamless scroll -->
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="pics/new_logo.png" alt="CarWorld Logo" class="logo-img">
+                <h2 class="logo-text">CarWorld</h2>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-text">
+            <div class="chip">New Arrivals</div>
+            <h1>Premium Cars for <br><span>Elite Drivers</span></h1>
+            <p>Experience the thrill of true engineering. Find your dream car with exclusive deals, uncompromised
+                quality, and state-of-the-art designs.</p>
+            <a href="cars.html" class="cta-button">Explore Collection <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <main>
+        <section class="features">
+            <div class="feature">
+                <div class="ui-glitch-trigger" onclick="discoverPrize()"></div>
+                <h2>Latest Models</h2>
+                <a href="cars.html">
+                    <img src="pics/car1.jpg" alt="Car Image" style="max-width: 100%; cursor: zoom-in;" onclick="openImageViewer(this.src); return false;">Explore Collection
+                </a>
+            </div>
+            <div class="feature">
+                <h2>Sport Series</h2>
+                <a href="cars.html">
+                    <img src="pics/car2.png" alt="Car Image" style="max-width: 100%; cursor: zoom-in;" onclick="openImageViewer(this.src); return false;">View High Performance
+                </a>
+            </div>
+            <div class="feature">
+                <h2>Luxury SUVs</h2>
+                <a href="cars.html">
+                    <img src="pics/car3.jpg" alt="Car Image" style="max-width: 100%; cursor: zoom-in;" onclick="openImageViewer(this.src); return false;">Discover Elegance
+                </a>
+            </div>
+            <div class="feature">
+                <h2>Executive Edition</h2>
+                <a href="cars.html">
+                    <img src="pics/car5.jpg" alt="Car Image" style="max-width: 100%; cursor: zoom-in;" onclick="openImageViewer(this.src); return false;">Premium Comfort
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3>About CarWorld</h3>
+                <p>CarWorld is your ultimate destination for finding the latest premium car models, exclusive deals, and
+                    expert automotive reviews. Drive your dream today with our state-of-the-art selection.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="cars.html"><i class="fas fa-chevron-right"></i> Our Cars</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <p>Follow us on social media for the latest automotive news and updates.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive offers and updates.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CarWorld. All rights reserved. Designed with <i class="fas fa-heart"
+                    style="color: var(--primary-color);"></i> for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="widgets-container">
+        <a href="https://wa.me/1234567890" target="_blank" class="widget-btn whatsapp-btn" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button class="widget-btn chat-btn" id="openChat" title="Live Support" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- Chatbox UI -->
+    <div class="chatbox" id="chatbox">
+        <div class="chatbox-header">
+            <div class="chat-title">
+                <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-info">
+                    <h3>Support Agent <span class="online-dot"></span></h3>
+                    <p>Typically replies instantly</p>
+                </div>
+            </div>
+            <button class="close-chat" onclick="toggleChat()"><i class="fas fa-times"></i></button>
+        </div>
+
+        <div class="chatbox-body" id="chatBody">
+            <div class="chat-msg bot">
+                Hello! Welcome to CarWorld. How can I help you find your dream car today?
+                <span class="chat-time" id="timeNow"></span>
+            </div>
+        </div>
+        <div class="chatbox-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChat(event)">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Celebration Flash & Overlay -->
+    <div class="flash-screen" id="flashScreen"></div>
+    <div class="celebration-overlay" id="celebrationOverlay">
+        <div class="celebration-box" id="celebrationBox">
+            <button class="close-celebration" onclick="closeCelebration()" title="Close Prize Modal"><i
+                    class="fas fa-times"></i></button>
+            <!-- step 1: Prize Info -->
+            <div id="prizeInfo">
+                <div style="font-size: 3rem; margin-bottom: 10px;">🎉</div>
+                <h2>ELITE JACKPOT!</h2>
+                <p class="gift-text">You've unlocked the <strong>Diamond Legacy Tier</strong>.</p>
+                <div class="gift-card-preview">
+                    <h3>VIP DIAMOND PASS</h3>
+                    <p>1 Year Free Maintenance & Luxury Concierge</p>
+                    <div style="font-size: 0.7rem; margin-top: 10px; color: var(--text-secondary);">EXCLUSIVE ID:
+                        CW-889-JACKPOT</div>
+                </div>
+                <button class="cta-button" onclick="showClaimForm()" style="margin: 0 auto;">CLAIM NOW <i
+                        class="fas fa-arrow-right"></i></button>
+            </div>
+
+            <!-- step 2: Claim Form -->
+            <div class="claim-form-container" id="claimForm">
+                <h3 class="prize-subtitle">Register Your Prize</h3>
+                <div class="premium-form">
+                    <div class="form-group">
+                        <label for="claimName">Full Name</label>
+                        <input type="text" id="claimName" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="claimEmail">Email Address</label>
+                        <input type="email" id="claimEmail" placeholder="Enter your email">
+                    </div>
+                    <button class="cta-button" onclick="submitClaim()" style="margin: 0 auto; width: 100%;">ACTIVATE
+                        MEMBERSHIP <i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <!-- step 3: Success with Celebration -->
+            <div class="claim-success" id="claimSuccess">
+                <div class="congrats-icon">🎊</div>
+                <h2 class="congrats-title">CONGRATULATIONS!</h2>
+                <p class="gift-text">Your <strong>Diamond Legacy</strong> Membership is now Active.</p>
+                <div class="promo-code-box">
+                    <span
+                        style="font-size: 0.8rem; color: var(--text-secondary); display: block; margin-bottom: 5px;">YOUR
+                        EXCLUSIVE CODE:</span>
+                    <div class="promo-code">CW-ELITE-JACKPOT-2026</div>
+                </div>
+                <div class="success-actions">
+                    <button class="cta-button" onclick="closeCelebration()" style="margin: 0 auto;">EXPLORE CARS <i
+                            class="fas fa-car"></i></button>
+                </div>
+                <a href="index.html" class="success-close-link" title="Back to Home"><i class="fas fa-times"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Image Viewer Modal -->
+    <div class="image-viewer-overlay" id="imageViewerOverlay">
+        <button class="viewer-close" onclick="closeImageViewer()" title="Close Viewer"><i class="fas fa-times"></i></button>
+        <div class="viewer-controls">
+            <button onclick="zoomViewer(0.5)" title="Zoom In"><i class="fas fa-search-plus"></i></button>
+            <button onclick="zoomViewer(-0.5)" title="Zoom Out"><i class="fas fa-search-minus"></i></button>
+            <button onclick="resetViewer()" title="Reset View"><i class="fas fa-compress"></i></button>
+        </div>
+        <div class="viewer-container" id="viewerContainer">
+            <img src="" alt="Zoomed Car" id="viewerImage">
+            <div class="drag-hint"><i class="fas fa-hand-paper"></i> Click & Drag to Pan</div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('timeNow').innerText = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+        let autoHideTimer;
+
+        function discoverPrize() {
+            const overlay = document.getElementById('celebrationOverlay');
+            const flash = document.getElementById('flashScreen');
+
+            // Trigger Flash
+            flash.classList.add('active');
+            setTimeout(() => flash.classList.remove('active'), 500);
+
+            // Show Celebration
+            setTimeout(() => {
+                overlay.classList.add('active');
+                playHappySound();
+                spawnConfetti();
+            }, 200);
+
+            // Reset view state
+            resetCelebration();
+
+            // Auto-hide after 15 seconds (longer because of the form)
+            autoHideTimer = setTimeout(() => {
+                closeCelebration();
+            }, 15000);
+        }
+
+        function showClaimForm() {
+            // Hide the initial prize info completely
+            document.getElementById('prizeInfo').style.display = 'none';
+            // Show the registration form
+            document.getElementById('claimForm').classList.add('active');
+            // Stop the auto-hide timer so the user has time to fill the form
+            if (autoHideTimer) clearTimeout(autoHideTimer);
+        }
+
+        function submitClaim() {
+            const name = document.getElementById('claimName').value;
+            const email = document.getElementById('claimEmail').value;
+            if (!name || !email) return alert('Please fill in your details!');
+
+            document.getElementById('claimForm').classList.remove('active');
+            document.getElementById('claimSuccess').classList.add('active');
+
+            // Re-trigger confetti for success
+            spawnConfetti();
+        }
+
+        function resetCelebration() {
+            document.getElementById('prizeInfo').style.display = 'block';
+            document.getElementById('claimForm').classList.remove('active');
+            document.getElementById('claimSuccess').classList.remove('active');
+            document.getElementById('claimName').value = '';
+            document.getElementById('claimEmail').value = '';
+        }
+
+        function closeCelebration() {
+            document.getElementById('celebrationOverlay').classList.remove('active');
+            setTimeout(resetCelebration, 500);
+        }
+
+        function playHappySound() {
+            try {
+                const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+                // Success Chime
+                const playTone = (freq, startTime, duration, type = 'sine') => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = type;
+                    osc.frequency.setValueAtTime(freq, startTime);
+                    gain.gain.setValueAtTime(0.1, startTime);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(startTime);
+                    osc.stop(startTime + duration);
+                };
+
+                // Clapping Simulation (Noise)
+                const playClap = (startTime) => {
+                    const bufferSize = audioCtx.sampleRate * 0.1;
+                    const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+                    const data = buffer.getChannelData(0);
+                    for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+
+                    const noise = audioCtx.createBufferSource();
+                    noise.buffer = buffer;
+                    const filter = audioCtx.createBiquadFilter();
+                    filter.type = 'highpass';
+                    filter.frequency.value = 1000;
+                    const gain = audioCtx.createGain();
+                    gain.gain.setValueAtTime(0.05, startTime);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.1);
+
+                    noise.connect(filter);
+                    filter.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    noise.start(startTime);
+                };
+
+                // Play a sequence
+                playTone(523.25, audioCtx.currentTime, 0.5); // C5
+                playTone(659.25, audioCtx.currentTime + 0.1, 0.5); // E5
+                playTone(783.99, audioCtx.currentTime + 0.2, 0.5); // G5
+                playTone(1046.50, audioCtx.currentTime + 0.3, 0.8, 'square'); // C6
+
+                // Add some claps
+                for (let i = 0; i < 8; i++) {
+                    playClap(audioCtx.currentTime + 0.3 + (i * 0.1));
+                }
+            } catch (e) { console.log('Audio disabled'); }
+        }
+
+        function spawnConfetti() {
+            const overlay = document.getElementById('celebrationOverlay');
+            const colors = ['#f39c12', '#ffffff', '#ff4b2b', '#25D366', '#d68910'];
+            for (let i = 0; i < 100; i++) {
+                const p = document.createElement('div');
+                p.className = 'confetti-particle';
+                p.style.left = Math.random() * 100 + 'vw';
+                p.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                p.style.width = Math.random() * 8 + 5 + 'px';
+                p.style.height = p.style.width;
+                p.style.animationDuration = Math.random() * 3 + 2 + 's';
+                p.style.animationDelay = Math.random() * 0.5 + 's';
+                overlay.appendChild(p);
+                setTimeout(() => p.remove(), 5000);
+            }
+        }
+
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        function toggleChat() {
+            const chatbox = document.getElementById('chatbox');
+            chatbox.classList.toggle('active');
+            if (chatbox.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+            }
+        }
+
+        function handleChat(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const chatBody = document.getElementById('chatBody');
+            const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            const userMsg = document.createElement('div');
+            userMsg.className = 'chat-msg user';
+            userMsg.innerHTML = text + '<span class="chat-time">' + time + '</span>';
+            chatBody.appendChild(userMsg);
+
+            input.value = '';
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            setTimeout(() => {
+                const botMsg = document.createElement('div');
+                botMsg.className = 'chat-msg bot';
+                botMsg.innerHTML = 'Thanks for your message! An agent will be with you shortly. <span class="chat-time">' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + '</span>';
+                chatBody.appendChild(botMsg);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }, 1000);
+        }
+
+        /* --- Image Viewer Logic --- */
+        const viewerOverlay = document.getElementById('imageViewerOverlay');
+        const viewerImage = document.getElementById('viewerImage');
+        const viewerContainer = document.getElementById('viewerContainer');
+        let viewScale = 1;
+        let viewTranslateX = 0;
+        let viewTranslateY = 0;
+        let isDragging = false;
+        let startX, startY;
+
+        function openImageViewer(src) {
+            viewerImage.src = src;
+            viewerOverlay.classList.add('active');
+            resetViewer();
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeImageViewer() {
+            viewerOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function zoomViewer(delta) {
+            viewScale += delta;
+            if (viewScale < 0.5) viewScale = 0.5;
+            if (viewScale > 5) viewScale = 5;
+            updateViewTransform();
+        }
+
+        function resetViewer() {
+            viewScale = 1;
+            viewTranslateX = 0;
+            viewTranslateY = 0;
+            updateViewTransform();
+        }
+
+        function updateViewTransform() {
+            viewerImage.style.transform = `translate(${viewTranslateX}px, ${viewTranslateY}px) scale(${viewScale})`;
+        }
+
+        // Mouse Dragging Logic
+        viewerContainer.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            startX = e.clientX - viewTranslateX;
+            startY = e.clientY - viewTranslateY;
+            viewerContainer.style.cursor = 'grabbing';
+            e.preventDefault(); // prevent native image dragging
+        });
+
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            viewTranslateX = e.clientX - startX;
+            viewTranslateY = e.clientY - startY;
+            updateViewTransform();
+        });
+
+        window.addEventListener('mouseup', () => {
+            isDragging = false;
+            viewerContainer.style.cursor = 'grab';
+        });
+
+        // Touch Dragging Logic
+        viewerContainer.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                isDragging = true;
+                startX = e.touches[0].clientX - viewTranslateX;
+                startY = e.touches[0].clientY - viewTranslateY;
+            }
+        });
+
+        window.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            viewTranslateX = e.touches[0].clientX - startX;
+            viewTranslateY = e.touches[0].clientY - startY;
+            updateViewTransform();
+        });
+
+        window.addEventListener('touchend', () => {
+            isDragging = false;
+        });
+
+        // Mouse Wheel Zoom Logic
+        viewerContainer.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            if (e.deltaY < 0) {
+                zoomViewer(0.2); // zoom in
+            } else {
+                zoomViewer(-0.2); // zoom out
+            }
+        });
+    </script>
+</body>
+
+</html>

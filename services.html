@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the services offered by CarWorld, including car sales, financing, maintenance, and more.">
+    <title>Services - CarWorld</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Live Updates Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+            <!-- Duplicate for seamless scroll -->
+            <div class="ticker-content">
+                <div class="ticker-item"><span class="live-indicator"><span class="live-dot"></span> LIVE</span><i
+                        class="fas fa-fire"></i> Special discounts on new arrivals!</div>
+                <div class="ticker-item"><i class="fas fa-headset"></i> 24/7 Customer Support Available</div>
+                <div class="ticker-item"><i class="fas fa-car"></i> Book a test drive today!</div>
+                <div class="ticker-item"><i class="fas fa-star"></i> Rated #1 Premium Car Dealer</div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="pics/new_logo.png" alt="CarWorld Logo" class="logo-img">
+                <h2 class="logo-text">CarWorld</h2>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Services Hero Banner -->
+        <section class="services-hero">
+            <div class="hero-content">
+                <div class="chip">Our Expertise</div>
+                <h1>World-Class <span>Auto Services</span></h1>
+                <p>From premium sales to professional maintenance, we provide everything your vehicle needs.</p>
+            </div>
+        </section>
+
+        <!-- Services Intro -->
+        <section class="services-intro">
+            <h2>Experience Perfection</h2>
+            <p>At CarWorld, we lead with innovation and excellence. Discover our comprehensive range of services
+                designed for the modern automotive enthusiast.</p>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="services-grid">
+            <div class="service-card">
+                <img src="pics/cars7.jpg" alt="Premium Car Sales">
+                <h3>Executive Sales</h3>
+                <p>Curated selection of high-end vehicles from the world's most prestigious brands. Quality and luxury
+                    redefined.</p>
+            </div>
+            <div class="service-card">
+                <img src="pics/car5.jpg" alt="VIP Car Financing">
+                <h3>VIP Financing</h3>
+                <p>Exclusive rates and flexible payment plans tailored to your lifestyle. Drive your dream with absolute
+                    ease.</p>
+            </div>
+            <div class="service-card">
+                <img src="pics/car4.webp" alt="Master Technician Support">
+                <h3>Expert Servicing</h3>
+                <p>Premier maintenance by certified master technicians. We ensure your vehicle maintains peak
+                    performance and longevity.</p>
+            </div>
+            <div class="service-card">
+                <img src="pics/car8.webp" alt="Elite Trade-In Program">
+                <h3>Elite Trade-In</h3>
+                <p>Seamless appraisal and premium market value for your current vehicle. Upgrade to excellence in one
+                    simple step.</p>
+            </div>
+        </section>
+
+        <!-- Premium CTA Section -->
+        <section class="cta-section">
+            <h2 class="section-title">Ready for a <span>New Journey?</span></h2>
+            <p>Connect with our expert consultants today for a personalized experience tailored to your needs.</p>
+            <a href="contact.html" class="cta-button" style="margin-top: 20px;">Get Started Today <i
+                    class="fas fa-arrow-right"></i></a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3>About CarWorld</h3>
+                <p>CarWorld is your ultimate destination for finding the latest premium car models, exclusive deals, and
+                    expert automotive reviews. Drive your dream today with our state-of-the-art selection.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="cars.html"><i class="fas fa-chevron-right"></i> Our Cars</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <p>Follow us on social media for the latest automotive news and updates.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive offers and updates.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CarWorld. All rights reserved. Designed with <i class="fas fa-heart"
+                    style="color: var(--primary-color);"></i> for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="widgets-container">
+        <a href="https://wa.me/1234567890" target="_blank" class="widget-btn whatsapp-btn" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button class="widget-btn chat-btn" id="openChat" title="Live Support" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- Chatbox UI -->
+    <div class="chatbox" id="chatbox">
+        <div class="chatbox-header">
+            <div class="chat-title">
+                <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-info">
+                    <h3>Support Agent <span class="online-dot"></span></h3>
+                    <p>Typically replies instantly</p>
+                </div>
+            </div>
+            <button class="close-chat" onclick="toggleChat()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbox-body" id="chatBody">
+            <div class="chat-msg bot">
+                Hello! Welcome to CarWorld. How can I help you find your dream car today?
+                <span class="chat-time" id="timeNow"></span>
+            </div>
+        </div>
+        <div class="chatbox-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChat(event)">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('timeNow').innerText = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        function toggleChat() {
+            const chatbox = document.getElementById('chatbox');
+            chatbox.classList.toggle('active');
+            if (chatbox.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+            }
+        }
+
+        function handleChat(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const chatBody = document.getElementById('chatBody');
+            const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            const userMsg = document.createElement('div');
+            userMsg.className = 'chat-msg user';
+            userMsg.innerHTML = text + '<span class="chat-time">' + time + '</span>';
+            chatBody.appendChild(userMsg);
+
+            input.value = '';
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            setTimeout(() => {
+                const botMsg = document.createElement('div');
+                botMsg.className = 'chat-msg bot';
+                botMsg.innerHTML = 'Thanks for your message! An agent will be with you shortly. <span class="chat-time">' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + '</span>';
+                chatBody.appendChild(botMsg);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }, 1000);
+        }
+    </script>
+</body>
+
+</html>
